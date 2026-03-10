@@ -18,6 +18,9 @@ export default function Footer() {
           &copy; {new Date().getFullYear()} Java June's. All rights reserved.
         </p>
         <div className="mt-4 flex justify-center gap-6 text-sm text-muted-foreground">
+          <a href="/logo.svg" download="javajunes-logo.svg" className="hover:text-primary transition-colors font-medium">
+            Download Logo (SVG)
+          </a>
           <a href="#" className="hover:text-primary transition-colors">Privacy Policy</a>
           <a href="#" className="hover:text-primary transition-colors">Terms of Service</a>
         </div>
